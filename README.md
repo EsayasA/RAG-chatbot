@@ -22,6 +22,32 @@ The project combines **FastAPI**, **Next.js**, **Ollama**, and **ChromaDB** to b
 
 ---
 
+### Home
+
+![Home](screenshots/home.png)
+
+### Admin Dashboard
+
+![Admin](screenshots/admin.png)
+
+### Upload PDFs
+
+![Upload](screenshots/uploaded_files.png)
+
+
+### Manage Documents
+
+![Documents](screenshots/admin_manage.png)
+
+### Chat
+
+![Chat](screenshots/chat.png)
+![Chat](screenshots/chat_response.png)
+
+
+
+---
+
 # Architecture
 
 ```
